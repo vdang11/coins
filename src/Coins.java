@@ -7,7 +7,7 @@ public class Coins {
 	        if (A[i] == A[i + 1]) base++;
 	    }
 
-	    int best = base;
+	    int best = -1;
 
 	    for (int i = 0; i < n; i++) {
 	        int adjBeforeFlip = 0;
@@ -30,7 +30,9 @@ public class Coins {
 
 	public static void main(String[] args) {
 		int[] A = { 1, 1, 0, 1, 0, 0, 1, 1 };
+		int [] B= {1,1,1,1,1};
 		System.out.println(Solution(A));
+		System.out.println(Solution(B));
 
 	}
 
